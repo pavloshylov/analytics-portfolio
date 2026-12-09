@@ -11,6 +11,12 @@ Each case is a full analysis with a clear recommendation. Public or synthetic da
 | Payment Funnel Audit | Funnel in SQL, bug vs. user behaviour vs. UX, revenue impact, priorities | [open](https://pavloshylov.github.io/analytics-portfolio/payment-funnel-audit.html) | [funnel-audit](funnel-audit/) |
 | E-commerce Dashboard | Data cleaning, YoY revenue, new vs returning, cohort retention, markets | [open](https://pavloshylov.github.io/analytics-portfolio/ecommerce-dashboard.html) | [retail-dashboard](retail-dashboard/) |
 
+## Automation project
+
+| Project | What it shows | Code |
+|---|---|---|
+| RFQ Document Extraction | PDFs, scans, Excel and e-mails to validated structured data, catalog matching, review queue, accuracy report | [rfq-document-extraction](https://github.com/pavloshylov/rfq-document-extraction) |
+
 ## Reproduce
 
 ```
